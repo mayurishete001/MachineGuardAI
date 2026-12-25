@@ -1,0 +1,38 @@
+
+# Data Processing
+pandas
+numpy
+
+# Data Visualization
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+xgboost
+joblib
+shap
+
+# Backend - FastAPI
+fastapi
+uvicorn[standard]
+pydantic
+
+# Database
+sqlalchemy
+psycopg[binary]
+python-dotenv
+
+# Dashboard
+streamlit
+requests
+
+# Testing
+pytest
+httpx
+
+# Jupyter Notebook
+notebook
+ipykernel
+#uvicorn app.main:app --reload
+#streamlit run dashboard/app.py
